@@ -1,0 +1,248 @@
+/* ---------- GERAL ---------- */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+  background:#efefef;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  min-height:100vh;
+
+  padding:20px;
+
+}
+
+/* ---------- CARD ---------- */
+
+.container{
+
+  width:100%;
+
+  max-width:430px;
+
+  background:#fff;
+
+  border-radius:20px;
+
+  padding:35px;
+
+  box-shadow:0 12px 35px rgba(0,0,0,.15);
+
+  text-align:center;
+
+}
+
+/* ---------- LOGO ---------- */
+
+.logo{
+
+  width:220px;
+
+  max-width:90%;
+
+  margin-bottom:25px;
+
+}
+
+/* ---------- TÍTULO ---------- */
+
+h1{
+
+  color:#333;
+
+  font-size:28px;
+
+  margin-bottom:10px;
+
+}
+
+p{
+
+  color:#666;
+
+  line-height:1.5;
+
+}
+
+/* ---------- INPUT ---------- */
+
+input{
+
+  width:100%;
+
+  margin-top:25px;
+
+  padding:15px;
+
+  border:2px solid #ddd;
+
+  border-radius:12px;
+
+  font-size:18px;
+
+  outline:none;
+
+  transition:.25s;
+
+}
+
+input:focus{
+
+  border-color:#F56A00;
+
+  box-shadow:0 0 12px rgba(245,106,0,.25);
+
+}
+
+/* ---------- BOTÃO ---------- */
+
+button{
+
+  width:100%;
+
+  margin-top:18px;
+
+  padding:16px;
+
+  border:none;
+
+  border-radius:12px;
+
+  background:#F56A00;
+
+  color:white;
+
+  font-size:18px;
+
+  font-weight:bold;
+
+  cursor:pointer;
+
+  transition:.25s;
+
+}
+
+button:hover{
+
+  background:#D85A00;
+
+  transform:translateY(-2px);
+
+}
+
+/* ---------- RESULTADO ---------- */
+
+#resultado{
+
+  margin-top:35px;
+
+  padding-top:25px;
+
+  border-top:1px solid #eee;
+
+}
+
+/* ---------- ENDEREÇO ---------- */
+
+#resultado h3{
+
+  color:#333;
+
+  margin-bottom:12px;
+
+}
+
+#resultado p{
+
+  margin-bottom:15px;
+
+}
+
+/* ---------- STATUS ---------- */
+
+.status{
+
+  padding:16px;
+
+  border-radius:12px;
+
+  font-size:20px;
+
+  font-weight:bold;
+
+  margin:20px 0;
+
+}
+
+.delivery{
+
+  background:#EAF9EC;
+
+  color:#188038;
+
+  border:2px solid #7DDC92;
+
+}
+
+.ml{
+
+  background:#FFF4E5;
+
+  color:#E66A00;
+
+  border:2px solid #FFD08A;
+
+}
+
+.erro{
+
+  background:#FFEAEA;
+
+  color:#C62828;
+
+  border:2px solid #FF9E9E;
+
+}
+
+/* ---------- LINKS ---------- */
+
+a{
+
+  text-decoration:none;
+
+}
+
+/* ---------- RESPONSIVO ---------- */
+
+@media(max-width:480px){
+
+  .container{
+
+      padding:25px;
+
+  }
+
+  h1{
+
+      font-size:24px;
+
+  }
+
+  button{
+
+      font-size:17px;
+
+  }
+
+}

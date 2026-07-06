@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consulta de Entrega</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <img src="img/logo.png" class="logo">
+
+    <h1>Consulte sua região</h1>
+
+    <p>Digite seu CEP para verificar a forma de entrega.</p>
+
+    <input
+        type="text"
+        id="cep"
+        placeholder="Ex: 83800-000"
+        maxlength="9">
+
+    <button onclick="consultar()">Consultar</button>
+
+    <div id="resultado"></div>
+
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
